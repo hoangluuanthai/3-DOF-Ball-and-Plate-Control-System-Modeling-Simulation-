@@ -26,7 +26,7 @@ This project focuses on the theoretical research, mathematical modeling, and sim
 * Developed a complete simulation environment in **MATLAB & Simulink**.
 * Verified the mathematical model against theoretical expectations using step response and trajectory tracking analysis.
 
-## 🛠 Tech Stack
+## 🛠 Technology Stack
 * **Software:** MATLAB & Simulink.
 * **Toolboxes:** Symbolic Math Toolbox, Control System Toolbox.
 * **Methodologies:** Euler-Lagrange Dynamics, PID Control, Numerical Integration.
